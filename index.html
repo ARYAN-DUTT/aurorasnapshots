@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOME | Aurora Snapshots 1</title>
+  <meta name="description" content="Aurora Snapshots offers modern, high-end Canon DSLR photobooth rentals with instant printing, live gallery, curated props, and custom backdrops.">
+  <link rel="icon" href="./assets/images/favicon.ico">
+  <link rel="stylesheet" href="./assets/fonts/fonts.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body id="top">
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-logo" href="#top" aria-label="Aurora Snapshots Photobooth Home">
+        <img
+          src="./assets/images/logo.avif"
+          alt="Aurora Snapshots Photobooth"
+          width="267"
+          height="49"
+          decoding="async"
+        >
+      </a>
+
+      <nav class="primary-nav" aria-label="Site">
+        <ul role="list">
+          <li><a href="#top" aria-current="page">HOME</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#services">SERVICES</a></li>
+          <li><a href="#packages">PACKAGES</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn-header-book" href="#contact">BOOK</a>
+
+      <button
+        type="button"
+        id="drawer-open"
+        class="mobile-menu-btn"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+      >
+        <svg width="26" height="22" viewBox="0 0 26 22" fill="none" aria-hidden="true">
+          <line x1="2" y1="3" x2="24" y2="3" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+          <line x1="2" y1="11" x2="24" y2="11" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+          <line x1="2" y1="19" x2="24" y2="19" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (Native Modal Dialog) -->
+  <dialog class="drawer" id="mobile-nav-drawer" aria-label="Navigation menu">
+    <div class="drawer-scroller">
+      <nav class="drawer-sheet" aria-label="Mobile navigation">
+        <div class="drawer-top">
+          <button type="button" id="drawer-close" class="drawer-close-btn" aria-label="Close navigation menu" autofocus>
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+              <line x1="4" y1="4" x2="22" y2="22" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="22" y1="4" x2="4" y2="22" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="drawer-links" role="list">
+          <li><a href="#top" class="is-active">HOME</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#services">SERVICES</a></li>
+          <li><a href="#packages">PACKAGES</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </dialog>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <img
+        class="hero-bg"
+        src="./assets/images/hero.avif"
+        alt="Guests enjoying the Aurora Snapshots photobooth at an outdoor event"
+        width="1440"
+        height="740"
+        fetchpriority="high"
+        decoding="async"
+      >
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 id="hero-heading" class="hero-title">AURORA<br>SNAPSHOTS</h1>
+        <div class="hero-quote-mark" aria-hidden="true">
+          <svg viewBox="0 0 200 200" width="32" height="32" fill="currentColor">
+            <path d="M86.586 49.574c-19.8 13.01-37.742 37.789-39.6 57.614.62 0 4.949-.62 8.042-.62 17.326 0 29.7 13.006 29.7 31.591a32.635 32.635 0 0 1-32.793 32.834c-20.416 0-38.358-16.727-38.358-47.081 0-37.789 21.654-72.477 50.116-92.919zm98.994 0c-19.8 13.01-37.123 37.789-39.6 57.614.616 0 4.948-.62 8.042-.62 17.322 0 30.316 13.006 30.316 31.591 0 17.964-14.848 32.834-33.41 32.834-20.416 0-38.358-16.727-38.358-47.081 0-37.789 21.652-72.477 50.113-92.919z"/>
+          </svg>
+        </div>
+        <a class="btn-hero-cta" href="#contact">REQUEST A FREE QUOTE</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section" aria-labelledby="about-story-heading">
+      <div class="about-media">
+        <img
+          src="./assets/images/about-booth.avif"
+          alt="Sleek white Aurora Snapshots Canon DSLR photobooth stand with glowing ring light"
+          width="720"
+          height="983"
+          loading="lazy"
+          decoding="async"
+        >
+      </div>
+      <div class="about-copy-wrap">
+        <div class="about-copy">
+          <h2 id="about-story-heading" class="about-heading">Our Story</h2>
+          <p>
+            Aurora Snapshots was founded with a simple vision: to make capturing memories effortless, fun, and stylish. After working in the photobooth industry and seeing firsthand how much joy it brings to people, we knew we had to create something of our own. We set out to build a modern, high-end photobooth company that offers more than just photos—it offers an experience.
+          </p>
+          <p>
+            We use professional-grade Canon DSLR cameras and studio-quality lighting, ensuring that every snapshot is crisp, vibrant, and worthy of your memories. Unlike traditional photobooths, our setup feels like a mini professional studio, giving guests a high-quality keepsake they’ll cherish forever.
+          </p>
+
+          <h2 class="about-heading about-heading-second">What Makes Us Different?</h2>
+          <p>
+            At Aurora Snapshots, we go beyond the ordinary. Our photobooths are customizable, interactive, and designed to fit seamlessly into any event. We work closely with our clients to create a tailored experience—from personalized backdrops and branded photo templates to green screens and full vinyl wraps. Whether it’s a luxury wedding or a corporate activation, we make sure the experience is one-of-a-kind and unforgettable. We are here to elevate your event with an unforgettable photobooth experience.
+          </p>
+
+          <p class="about-signoff">Cheers from Aurora Snapshots,</p>
+          <p class="about-tagline">”A snapshot for every smile”</p>
+
+          <a class="btn-dark btn-about" href="#contact">BOOK NOW</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section" aria-labelledby="services-heading">
+      <div class="container">
+        <header class="services-header">
+          <h2 id="services-heading" class="section-display-heading">MORE THAN JUST PHOTOS</h2>
+          <p class="services-subtitle">This Photobooth guarantees the most fun you and your guests will have all day!</p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <img
+              src="./assets/images/service-prints.avif"
+              alt="Custom 2x6 photo strips held up in front of the glowing photobooth"
+              width="280"
+              height="381"
+              loading="lazy"
+              decoding="async"
+            >
+            <h3>INSTANT PRINTING &amp; DIGITAL SHARING</h3>
+            <p>
+              Enjoy instant photo prints right after they’re taken! Guests can choose between 2x6” photo strips or 4x6” prints, creating lasting keepsakes of their special moments. In addition to printed copies, guests can also receive their photos via text or email, allowing them to share memories instantly on social media. Whether as a fun souvenir or a heartfelt memento, our high-quality prints ensure your event is unforgettable!
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="./assets/images/service-props.avif"
+              alt="Event guests wearing oversized sunglasses and holding a Team Bride prop sign"
+              width="280"
+              height="381"
+              loading="lazy"
+              decoding="async"
+            >
+            <h3>PROPS TO ENHANCE YOUR EXPERIENCE</h3>
+            <p>
+              Enhance your photo-taking experience with props that add creativity, depth, and a unique touch to every shot. From aesthetic to themed décor, these elements transform ordinary pictures into visually captivating moments, making your photos stand out.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="./assets/images/service-live-gallery.avif"
+              alt="Guests using the touchscreen interface on the photobooth to view and share photos"
+              width="280"
+              height="381"
+              loading="lazy"
+              decoding="async"
+            >
+            <h3>LIVE GALLERY</h3>
+            <p>
+              Guests will receive a link to the live gallery instantly via text or email, making it easy to view your photos and share them on social media.
+              <br>
+              <em>Please note, Wi-Fi must be available at the venue for this feature.</em>
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="./assets/images/service-minimal-design.avif"
+              alt="Minimalist all-white photobooth setup at an event"
+              width="280"
+              height="381"
+              loading="lazy"
+              decoding="async"
+            >
+            <h3>SLEEK &amp; MINIMAL DESIGN WITH ON-SITE ATTENDANT</h3>
+            <p>
+              Our stylish all-white photobooth features a modern, minimalist design that blends effortlessly into any event setting. Each package includes one friendly attendants to guide guests and ensure everything runs smoothly from start to finish.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="./assets/images/service-bw-filter.avif"
+              alt="Couple posing in classic Hollywood Black and White beauty filter portrait"
+              width="280"
+              height="381"
+              loading="lazy"
+              decoding="async"
+            >
+            <h3>BLACK &amp; WHITE BEAUTY FILTER</h3>
+            <p>
+              Guests will have the option to experience the timeless elegance of our Hollywood Black &amp; White filter, designed to give your photos a classic, high-contrast look with a soft glow. Perfect for adding a vintage, cinematic touch to any event!
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="./assets/images/service-glam-filter.avif"
+              alt="Friends smiling together in studio-lit Glam Filter portrait"
+              width="280"
+              height="381"
+              loading="lazy"
+              decoding="async"
+            >
+            <h3>GLAM FILTER</h3>
+            <p>
+              Our Glam Filter enhances your photos with a flawless, airbrushed look, giving you a radiant glow and red-carpet-ready finish. Perfect for capturing stunning, magazine-quality memories!
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="./assets/images/service-backdrop.avif"
+              alt="Clean and modern standard white tension backdrop"
+              width="280"
+              height="381"
+              loading="lazy"
+              decoding="async"
+            >
+            <h3>STANDARD BACKDROP</h3>
+            <p>
+              We offer a sleek and elegant white backdrop, perfect for any event. Its clean and timeless look enhances every photo, making your memories stand out with a crisp and modern touch. More options available!
+            </p>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="./assets/images/service-customize.avif"
+              alt="Personalized wedding guestbook and custom event table setup"
+              width="280"
+              height="381"
+              loading="lazy"
+              decoding="async"
+            >
+            <h3>CUSTOMIZE YOUR EVENT</h3>
+            <p>
+              This is your special event—make it truly yours! We offer customizable options to enhance your experience, including keychain station and a guestbook where guests can leave heartfelt messages alongside their photos. Plus, you can personalize the photo template to match your theme, ensuring every detail reflects your style. Create lasting memories your way!
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages-section" aria-labelledby="packages-heading">
+      <div class="container">
+        <h2 id="packages-heading" class="section-display-heading packages-heading">OUR PACKAGES</h2>
+
+        <div class="packages-grid">
+          <article class="package-card">
+            <img
+              class="package-img"
+              src="./assets/images/package-basic.avif"
+              alt="Group of four friends posing in the Basic photobooth package"
+              width="320"
+              height="231"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="package-body">
+              <h3 class="package-tier">BASIC</h3>
+              <p class="package-duration">2 HOURS OF BOOTH TIME</p>
+              <ul class="package-features">
+                <li>Unlimited High-quality photos (both B/W &amp; Coloured options)</li>
+                <li>Custom-designed photo templates</li>
+                <li>Curated prop collection</li>
+                <li>Premium White Backdrop</li>
+                <li>Digital gallery after the event</li>
+                <li>Instant sharing option</li>
+                <li>Friendly On-Site attendant</li>
+              </ul>
+              <p class="package-price">$475</p>
+              <a class="btn-dark btn-package" href="#contact" data-select-package="Basic (2 Hours)">REQUEST A FREE QUOTE</a>
+            </div>
+          </article>
+
+          <article class="package-card">
+            <img
+              class="package-img"
+              src="./assets/images/package-deluxe.avif"
+              alt="Three wedding guests smiling together in the Deluxe photobooth package"
+              width="320"
+              height="231"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="package-body">
+              <h3 class="package-tier">DELUXE</h3>
+              <p class="package-duration">3 HOURS OF BOOTH TIME</p>
+              <ul class="package-features">
+                <li>Unlimited High-quality photos (both B/W &amp; Coloured options)</li>
+                <li>Custom-designed photo templates</li>
+                <li>Curated prop collection</li>
+                <li>Premium White Backdrop</li>
+                <li>Digital gallery after the event</li>
+                <li>Instant sharing option</li>
+                <li>Friendly On-Site attendant</li>
+              </ul>
+              <p class="package-price">$575</p>
+              <a class="btn-dark btn-package" href="#contact" data-select-package="Deluxe (3 Hours)">REQUEST A FREE QUOTE</a>
+            </div>
+          </article>
+
+          <article class="package-card">
+            <img
+              class="package-img"
+              src="./assets/images/package-premium.avif"
+              alt="Couple posing in black and white portrait in the Premium photobooth package"
+              width="320"
+              height="231"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="package-body">
+              <h3 class="package-tier">PREMIUM</h3>
+              <p class="package-duration">4 HOURS OF BOOTH TIME</p>
+              <ul class="package-features">
+                <li>Unlimited High-quality photos (both B/W &amp; Coloured options)</li>
+                <li>Custom-designed photo templates</li>
+                <li>Curated prop collection</li>
+                <li>Premium White Backdrop</li>
+                <li>Digital gallery after the event</li>
+                <li>Instant sharing option</li>
+                <li>Friendly On-Site attendant</li>
+              </ul>
+              <p class="package-price">$675</p>
+              <a class="btn-dark btn-package" href="#contact" data-select-package="Premium (4 Hours)">REQUEST A FREE QUOTE</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Carousel Section -->
+    <section
+      id="testimonials"
+      class="testimonials-section carousel"
+      aria-roledescription="carousel"
+      aria-label="Client testimonials"
+    >
+      <div class="carousel-controls">
+        <button type="button" class="carousel-arrow carousel-arrow-prev" data-direction="previous" aria-label="Previous slide">
+          <svg width="20" height="36" viewBox="0 0 20 36" fill="none" aria-hidden="true">
+            <path d="M18 2L2 18L18 34" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button type="button" class="carousel-arrow carousel-arrow-next" data-direction="next" aria-label="Next slide">
+          <svg width="20" height="36" viewBox="0 0 20 36" fill="none" aria-hidden="true">
+            <path d="M2 2L18 18L2 34" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="carousel-track" tabindex="0" role="group" aria-label="Slides">
+        <div
+          class="testimonial-slide"
+          role="group"
+          aria-roledescription="slide"
+          aria-label="1 of 3"
+          data-marker-name="Go to slide 1"
+        >
+          <div class="testimonial-quote-icon" aria-hidden="true">
+            <svg viewBox="0 0 200 200" width="38" height="38" fill="currentColor">
+              <path d="M86.586 49.574c-19.8 13.01-37.742 37.789-39.6 57.614.62 0 4.949-.62 8.042-.62 17.326 0 29.7 13.006 29.7 31.591a32.635 32.635 0 0 1-32.793 32.834c-20.416 0-38.358-16.727-38.358-47.081 0-37.789 21.654-72.477 50.116-92.919zm98.994 0c-19.8 13.01-37.123 37.789-39.6 57.614.616 0 4.948-.62 8.042-.62 17.322 0 30.316 13.006 30.316 31.591 0 17.964-14.848 32.834-33.41 32.834-20.416 0-38.358-16.727-38.358-47.081 0-37.789 21.652-72.477 50.113-92.919z"/>
+            </svg>
+          </div>
+          <blockquote class="testimonial-quote">
+            "Aurora Snapshots' photobooth was the highlight of our event! It brought so much energy, laughter, and unforgettable moments. The props were amazing, and everyone had a blast striking poses. It’s more than just photos—it’s an experience!"
+          </blockquote>
+          <cite class="testimonial-author">Sarah Thompson</cite>
+        </div>
+
+        <div
+          class="testimonial-slide"
+          role="group"
+          aria-roledescription="slide"
+          aria-label="2 of 3"
+          data-marker-name="Go to slide 2"
+        >
+          <div class="testimonial-quote-icon" aria-hidden="true">
+            <svg viewBox="0 0 200 200" width="38" height="38" fill="currentColor">
+              <path d="M86.586 49.574c-19.8 13.01-37.742 37.789-39.6 57.614.62 0 4.949-.62 8.042-.62 17.326 0 29.7 13.006 29.7 31.591a32.635 32.635 0 0 1-32.793 32.834c-20.416 0-38.358-16.727-38.358-47.081 0-37.789 21.654-72.477 50.116-92.919zm98.994 0c-19.8 13.01-37.123 37.789-39.6 57.614.616 0 4.948-.62 8.042-.62 17.322 0 30.316 13.006 30.316 31.591 0 17.964-14.848 32.834-33.41 32.834-20.416 0-38.358-16.727-38.358-47.081 0-37.789 21.652-72.477 50.113-92.919z"/>
+            </svg>
+          </div>
+          <blockquote class="testimonial-quote">
+            "I loved how we could instantly Airdrop, text, or email our photos! No waiting, no hassle—just pure fun and instant memories. The online gallery made it even better, allowing us to relive the night over and over again!"
+          </blockquote>
+          <cite class="testimonial-author">James Carter</cite>
+        </div>
+
+        <div
+          class="testimonial-slide"
+          role="group"
+          aria-roledescription="slide"
+          aria-label="3 of 3"
+          data-marker-name="Go to slide 3"
+        >
+          <div class="testimonial-quote-icon" aria-hidden="true">
+            <svg viewBox="0 0 200 200" width="38" height="38" fill="currentColor">
+              <path d="M86.586 49.574c-19.8 13.01-37.742 37.789-39.6 57.614.62 0 4.949-.62 8.042-.62 17.326 0 29.7 13.006 29.7 31.591a32.635 32.635 0 0 1-32.793 32.834c-20.416 0-38.358-16.727-38.358-47.081 0-37.789 21.654-72.477 50.116-92.919zm98.994 0c-19.8 13.01-37.123 37.789-39.6 57.614.616 0 4.948-.62 8.042-.62 17.322 0 30.316 13.006 30.316 31.591 0 17.964-14.848 32.834-33.41 32.834-20.416 0-38.358-16.727-38.358-47.081 0-37.789 21.652-72.477 50.113-92.919z"/>
+            </svg>
+          </div>
+          <blockquote class="testimonial-quote">
+            "The custom-designed photos were such a special touch! Our guests left with personalized keepsakes, and they couldn’t stop raving about them. It was the best addition to our wedding reception!"
+          </blockquote>
+          <cite class="testimonial-author">Emily Rodriguez</cite>
+        </div>
+      </div>
+
+      <p class="visually-hidden carousel-status" role="status" aria-live="polite"></p>
+      <nav class="carousel-markers" aria-label="Choose a slide"></nav>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2 id="contact-heading" class="section-display-heading contact-heading">CONTACT</h2>
+          <p class="contact-lead">I'd love to hear from you............</p>
+          <p class="contact-copy">
+            Fill in the form below, and I'll reply with all of the information you need in under 24 hours, with no obligation to book, of course.
+          </p>
+          <p class="contact-copy">Also, feel free to contact me directly!</p>
+
+          <div class="contact-methods">
+            <a class="contact-method" href="tel:647-865-6003">
+              <svg viewBox="0 0 200 200" width="26" height="26" fill="currentColor" aria-hidden="true">
+                <path d="M66.248 47.383c2.234 0 4.783.813 6.746 3.742 5.289 7.88 10.39 15.304 13.215 20.359.956 1.715 1.884 6.569-1.238 10.083-2.696 3.029-5.074 3.772-6.511 5.984-.985 1.524-2.11 4.931-.259 8.848 2.213 4.678 4.913 8.52 10.838 14.54 6.018 5.917 9.859 8.615 14.546 10.829 1.53.722 2.984.99 4.276.99 2.019 0 3.647-.651 4.573-1.249 2.213-1.434 2.958-3.812 5.989-6.507 1.827-1.621 4.014-2.15 5.935-2.15 1.779 0 3.33.454 4.152.916 5.057 2.82 12.484 7.919 20.372 13.203 5.532 3.707 3.515 9.499 2.736 11.32-.783 1.821-4.788 7.847-13.4 12.352-2.37 1.239-5.497 1.974-9.288 1.974-11.935 0-30.424-7.304-52.356-29.225-28.895-28.88-32.402-51.787-27.261-61.607 4.506-8.61 10.536-12.613 12.36-13.392.854-.368 2.589-1.01 4.575-1.01zm0-8.383c-3.278 0-6.106.923-7.9 1.699C54.8 42.211 47.294 47.555 41.88 57.9c-6.765 12.922-3.295 39.381 28.762 71.419C98.22 156.883 118.998 161 128.929 161c5.024 0 9.457-.987 13.175-2.93 10.331-5.404 15.687-12.899 17.222-16.475 3.579-8.37 1.312-16.839-5.772-21.589-1.216-.813-2.421-1.623-3.606-2.42-6.566-4.414-12.769-8.585-17.35-11.141-2.239-1.252-5.244-1.975-8.238-1.977-4.382 0-8.36 1.473-11.504 4.264-2.088 1.855-3.389 3.574-4.34 4.827-.196.259-.44.582-.628.813h-.027c-.197 0-.43-.062-.694-.187-3.482-1.644-6.597-3.675-12.199-9.178-5.508-5.6-7.54-8.714-9.185-12.193-.152-.321-.191-.558-.189-.718.231-.188.557-.433.817-.63 1.255-.95 2.973-2.249 4.826-4.33 5.306-5.974 5.143-14.623 2.3-19.731-2.579-4.614-6.782-10.857-11.234-17.465-.772-1.148-1.557-2.312-2.346-3.487C76.736 41.648 71.866 39 66.248 39z"/>
+              </svg>
+              <span>647-865-6003</span>
+            </a>
+
+            <a class="contact-method" href="mailto:info@aurorasnapshots.com">
+              <svg viewBox="0 0 200 200" width="26" height="26" fill="currentColor" aria-hidden="true">
+                <path d="M35 56v88h130V56H35zm64.879 58.87L49.15 64.499h101.455L99.879 114.87zM72.191 99.311l-28.755 30.025V70.757l28.755 28.554zm6.009 5.967l21.679 21.525 21.677-21.525 28.93 30.224H49.254L78.2 105.278zm49.364-5.967l29-28.796v59.092l-29-30.296z"/>
+              </svg>
+              <span>info@aurorasnapshots.com</span>
+            </a>
+          </div>
+
+          <div class="charges-box">
+            <p class="charges-title">Additional Charges May Apply:</p>
+            <ul class="charges-list">
+              <li>Guestbook / Keychain add-on</li>
+              <li>Guestcount over 200</li>
+              <li>Custom Backdrop</li>
+              <li>Parking fees if on-site parking is unavailable</li>
+              <li>Trave fees outside GTA area</li>
+            </ul>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form" aria-labelledby="contact-heading" novalidate>
+          <div class="form-row">
+            <div class="form-field form-field-full">
+              <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+              <input id="full-name" name="fullName" type="text" autocomplete="name" required aria-describedby="full-name-error">
+              <p id="full-name-error" class="field-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="form-row form-row-half">
+            <div class="form-field">
+              <label for="phone">Phone <span aria-hidden="true">*</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-error">
+              <p id="phone-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+              <p id="email-error" class="field-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="form-row form-row-half">
+            <div class="form-field date-field-wrap">
+              <label for="event-date">Date <span aria-hidden="true">*</span></label>
+              <div class="date-input-box">
+                <input
+                  id="event-date"
+                  name="eventDate"
+                  type="text"
+                  placeholder="Select a date"
+                  readonly
+                  required
+                  aria-haspopup="dialog"
+                  aria-expanded="false"
+                  aria-controls="date-picker-popover"
+                  aria-describedby="event-date-error"
+                >
+                <button
+                  type="button"
+                  id="date-picker-toggle"
+                  class="date-picker-btn"
+                  aria-label="Open calendar date picker"
+                  aria-expanded="false"
+                  aria-controls="date-picker-popover"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="1"/>
+                    <line x1="16" y1="2" x2="16" y2="6"/>
+                    <line x1="8" y1="2" x2="8" y2="6"/>
+                    <line x1="3" y1="10" x2="21" y2="10"/>
+                  </svg>
+                </button>
+              </div>
+              <p id="event-date-error" class="field-error" hidden></p>
+
+              <!-- Interactive Calendar Popover -->
+              <div id="date-picker-popover" class="calendar-popover" role="dialog" aria-label="Choose event date" hidden>
+                <div class="calendar-header">
+                  <div class="calendar-nav-group">
+                    <button type="button" id="cal-prev-month" aria-label="Previous month">&lt;</button>
+                    <span id="cal-month-label" class="calendar-label">December</span>
+                    <button type="button" id="cal-next-month" aria-label="Next month">&gt;</button>
+                  </div>
+                  <div class="calendar-nav-group">
+                    <button type="button" id="cal-prev-year" aria-label="Previous year">&lt;</button>
+                    <span id="cal-year-label" class="calendar-label">2026</span>
+                    <button type="button" id="cal-next-year" aria-label="Next year">&gt;</button>
+                  </div>
+                </div>
+                <div class="calendar-weekdays" aria-hidden="true">
+                  <span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span>
+                </div>
+                <div id="cal-days-grid" class="calendar-days" role="grid" aria-label="Calendar days"></div>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="event-time">Time <span aria-hidden="true">*</span></label>
+              <div class="time-control-wrap">
+                <input
+                  id="event-time"
+                  name="eventTime"
+                  type="time"
+                  value="14:30"
+                  required
+                  aria-describedby="event-time-error"
+                >
+              </div>
+              <p id="event-time-error" class="field-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="form-row form-row-half">
+            <div class="form-field">
+              <label for="package-select">Select Your Package <span aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="package-select" name="package" required aria-describedby="package-select-error">
+                  <option value="" disabled selected>Choose an option</option>
+                  <option value="Basic (2 Hours)">Basic (2 Hours)</option>
+                  <option value="Deluxe (3 Hours)">Deluxe (3 Hours)</option>
+                  <option value="Premium (4 Hours)">Premium (4 Hours)</option>
+                </select>
+                <svg class="select-chevron" width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+                  <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <p id="package-select-error" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="headcount">Approximate Headcount <span aria-hidden="true">*</span></label>
+              <input id="headcount" name="headcount" type="number" min="1" inputmode="numeric" required aria-describedby="headcount-error">
+              <p id="headcount-error" class="field-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field form-field-full">
+              <label for="venue-address">Venue Address <span aria-hidden="true">*</span></label>
+              <input id="venue-address" name="venueAddress" type="text" autocomplete="street-address" required aria-describedby="venue-address-error">
+              <p id="venue-address-error" class="field-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field form-field-full">
+              <label for="event-notes">Tell me about your event? What are your top priorities? <span aria-hidden="true">*</span></label>
+              <textarea id="event-notes" name="eventNotes" rows="4" required aria-describedby="event-notes-error"></textarea>
+              <p id="event-notes-error" class="field-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="form-submit-row">
+            <button type="submit" class="btn-dark btn-send">Send</button>
+          </div>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <a class="footer-back-top" href="#top">
+      <svg width="24" height="14" viewBox="0 0 24 14" fill="none" aria-hidden="true">
+        <path d="M2 12L12 2L22 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Back to Top</span>
+    </a>
+    <p class="footer-copyright">
+      © 2025 Aurora Snapshots. Developed By:
+      <a href="https://jjdigital.co/" target="_blank" rel="noopener noreferrer">J&amp;J Digital</a>
+    </p>
+  </footer>
+
+  <!-- Fixed Desktop Social Bar -->
+  <aside class="social-bar" aria-label="Social Media">
+    <ul role="list">
+      <li>
+        <a href="https://www.facebook.com/wix" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <img src="./assets/images/social-facebook.avif" alt="Facebook" width="28" height="28">
+        </a>
+      </li>
+      <li>
+        <a href="https://www.twitter.com/wix" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+          <img src="./assets/images/social-twitter.avif" alt="Twitter" width="28" height="28">
+        </a>
+      </li>
+      <li>
+        <a href="https://www.pinterest.com/wixcom/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+          <img src="./assets/images/social-pinterest.avif" alt="Pinterest" width="28" height="28">
+        </a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/wix" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <img src="./assets/images/social-instagram.avif" alt="Instagram" width="28" height="28">
+        </a>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- Mobile Fixed Bottom-Left Back-to-Top Button -->
+  <a class="mobile-back-top" href="#top" aria-label="Back to top">
+    <svg width="18" height="10" viewBox="0 0 24 14" fill="none" aria-hidden="true">
+      <path d="M2 12L12 2L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+
+  <!-- Let's Chat Widget -->
+  <div class="chat-widget">
+    <section id="chat-panel" class="chat-panel" aria-label="Live chat" hidden>
+      <header class="chat-header">
+        <div>
+          <h2 class="chat-title">Let's Chat!</h2>
+          <p class="chat-subtitle">
+            <span class="chat-online-dot" aria-hidden="true"></span>
+            We’ll reply as soon as we can
+          </p>
+        </div>
+        <button type="button" id="chat-close" class="chat-close-btn" aria-label="Minimize chat">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <line x1="3" y1="3" x2="15" y2="15" stroke="currentColor" stroke-width="1.6"/>
+            <line x1="15" y1="3" x2="3" y2="15" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </button>
+      </header>
+
+      <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
+
+      <form id="chat-form" class="chat-composer">
+        <label class="visually-hidden" for="chat-input">Write your message</label>
+        <input
+          id="chat-input"
+          type="text"
+          placeholder="Write your message..."
+          autocomplete="off"
+        >
+        <button type="button" id="chat-emoji-btn" class="chat-icon-btn" aria-label="Insert smiley emoji">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M8.5 14.5c1 1.5 2.2 2 3.5 2s2.5-.5 3.5-2"/>
+            <circle cx="9" cy="10" r="1" fill="currentColor" stroke="none"/>
+            <circle cx="15" cy="10" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </button>
+        <button type="submit" class="chat-icon-btn" aria-label="Send message">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M22 2L11 13"/>
+            <path d="M22 2L15 22L11 13L2 9L22 2Z"/>
+          </svg>
+        </button>
+      </form>
+    </section>
+
+    <button
+      type="button"
+      id="chat-toggle"
+      class="chat-fab"
+      aria-label="Open chat"
+      aria-expanded="false"
+      aria-controls="chat-panel"
+    >
+      <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path
+          d="M16 5C9.373 5 4 9.582 4 15.234c0 2.946 1.466 5.6 3.813 7.465l-.953 4.165a.6.6 0 0 0 .858.665l4.467-2.297c1.213.344 2.495.536 3.815.536 6.627 0 12-4.582 12-10.534C28 9.582 22.627 5 16 5Z"
+          fill="#FFFFFF"
+        />
+        <circle cx="11.2" cy="15.2" r="1.45" fill="#8E8E8E"/>
+        <circle cx="16" cy="15.2" r="1.45" fill="#8E8E8E"/>
+        <circle cx="20.8" cy="15.2" r="1.45" fill="#8E8E8E"/>
+      </svg>
+    </button>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
